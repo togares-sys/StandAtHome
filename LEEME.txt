@@ -1,0 +1,24 @@
+ESTACIÓN LAUNCHER - proyecto Android
+
+OPCIÓN A: obtener el APK sin instalar nada (GitHub)
+1. Crea una cuenta gratuita en github.com y un repositorio nuevo.
+2. Sube TODO el contenido de esta carpeta (incluida la carpeta oculta .github).
+3. Ve a la pestaña "Actions", abre la última ejecución "Construir APK" y espera 3-5 minutos.
+4. Al terminar, descarga "estacion-apk" (un zip con app-debug.apk) y pásalo al móvil.
+
+OPCIÓN B: Android Studio
+1. Abre esta carpeta como proyecto y pulsa Build > Build APK(s).
+2. El APK queda en app/build/outputs/apk/debug/app-debug.apk
+
+INSTALACIÓN EN EL MÓVIL
+- Abre el APK y permite "instalar apps de orígenes desconocidos" cuando lo pida.
+- Para usarlo como pantalla de inicio: Ajustes > Apps > Apps predeterminadas > Aplicación de inicio > Estación.
+
+ABRIR APPS INSTALADAS DESDE UN ACCESO DIRECTO
+En un widget de accesos directos usa una dirección con este formato:
+intent://#Intent;package=com.spotify.music;end
+(sustituye el paquete por el de la app que quieras abrir).
+
+ACCESOS DIRECTOS A APLICACIONES (solo en el APK)
+Toca el lápiz, "+ Añadir widget" > Aplicaciones, y pulsa el "+" para elegir entre las apps instaladas.
+En modo edición, toca un icono para quitarlo.
